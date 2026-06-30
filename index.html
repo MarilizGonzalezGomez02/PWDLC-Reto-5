@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las noticias de hoy</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-banner">
+        Las noticias de hoy
+    </header>
+    <section class="actions-bar">
+        <div class="meta-info">
+            <div class="current-date" id="live-date">Cargando fecha...</div>
+            <button class="refresh-trigger" id="btn-refresh-text">Mostrar otras noticias</button>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar...">
+            <button id="btn-search">
+                <i class="mdi mdi-magnify"></i>
+            </button>
+        </div>
+    </section>
+    <main class="main-container">      
+        <section class="news-feed" id="news-feed-container">
+            </section>
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <span>También te puede interesar...</span>
+                <button class="refresh-icon" id="btn-refresh-icon" title="Refrescar noticias">
+                    <i class="mdi mdi-refresh"></i>
+                </button>
+            </div>
+            <ul class="sidebar-list" id="sidebar-list-container">
+                </ul>
+        </aside>
+    </main>
+    <div id="news-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" id="btn-close-modal">
+                <i class="mdi mdi-close"></i>
+            </button>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
